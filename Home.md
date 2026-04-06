@@ -1,4 +1,5 @@
-# Termo de Abertura
+# Termo de Abertura de Projeto
+
 ## Controle de Versões
 
 
