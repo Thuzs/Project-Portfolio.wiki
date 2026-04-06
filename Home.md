@@ -33,15 +33,30 @@
 ***
 
 
-## Objetivo do Projeto
+### Objetivo do Projeto
 Esse projeto tem como objetivo reunir e organizar todas as minhas informações profissionais e apresenta-las em um portfólio afim de demonstrar de forma clara meus objetivos futuros e carreira até o momento, facilitando minha apresentação no mercado de trabalho.
 
-## Justificativa do Projeto
+### Justificativa do Projeto
 A justificativa para a realização desse projeto é relacionada com a crescente competitividade dentro do mercado de trabalho especificamente na área de TI, onde a demonstração prática de habilidades e competências acaba sendo um diferencial.
 
 ### Descrição do Projeto e principais requisitos
-Header (Nome, Welcome, Job, Descrição Rápida)
-Secção 1 - Stacks Técnicas / Habilidades
-Secção 2 - Projetos (Sites, APIs)
-Secção 3 - Experiências Profissionais, Cursos Extracurriculares, Formação
-Footer - Contato (e-mail e celular)
+* Header (Nome, Welcome, Job, Descrição Rápida)
+* Secção 1 - Stacks Técnicas / Habilidades]
+* Secção 2 - Projetos (Sites, APIs)
+* Secção 3 - Experiências Profissionais, Cursos Extracurriculares, Formação
+* Footer - Contato (e-mail e celular)
+
+### Equipe do Projeto
+* Arthur Lima - Full Stack
+
+### Gerente do Projeto
+* Arthur Lima
+
+### Patrocinador
+* Yuri Komuta
+
+## Premissas e Restrições
+### Premissas:
+* A plataforma GitHub será utilizada para versionamento e hospedagem do portfólio;
+* O portfólio será acessado via navegador web, sem necessidade de aplicações externas;
+*
