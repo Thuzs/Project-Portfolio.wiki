@@ -1,1 +1,41 @@
-Welcome to the Thuzs wiki!
+# Termo de Abertura
+## Controle de Versões
+
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Autor(es)</th>
+      <th>Descrição</th>
+      <th>Versão</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>06/04/2026</td>
+      <td>Arthur Lima (<a target="blank" href="https://github.com/Thuzs">Thuzs</a>)</td>
+      <td>Criação documento no github/tap </td>
+      <td>
+      0.1  
+      </td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+
+## Objetivo do Projeto
+Esse projeto tem como objetivo reunir e organizar todas as minhas informações profissionais e apresenta-las em um portfólio afim de demonstrar de forma clara meus objetivos futuros e carreira até o momento, facilitando minha apresentação no mercado de trabalho.
+
+## Justificativa do Projeto
+A justificativa para a realização desse projeto é relacionada com a crescente competitividade dentro do mercado de trabalho especificamente na área de TI, onde a demonstração prática de habilidades e competências acaba sendo um diferencial.
+
+## Descrição do Projeto e principais requisitos
