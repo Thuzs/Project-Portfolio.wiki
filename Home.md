@@ -40,3 +40,4 @@ Esse projeto tem como objetivo reunir e organizar todas as minhas informações 
 A justificativa para a realização desse projeto é relacionada com a crescente competitividade dentro do mercado de trabalho especificamente na área de TI, onde a demonstração prática de habilidades e competências acaba sendo um diferencial.
 
 ## Descrição do Projeto e principais requisitos
+A plataforma será estruturada para apresentar informações pessoais, habilidades técnicas, projetos realizados e formas de contato.
