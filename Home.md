@@ -79,13 +79,29 @@ A justificativa para a realização desse projeto é relacionada com a crescente
 
 ## Marcos
 ### Dia 1
-Aprovação do TAP;
-Criação do repositório
+* Aprovação do TAP
+* Criação do repositório
 
 ### Dia 2
-Estrutura inicial do site;
-Inserção dos projetos
+* Estrutura inicial do site
+* Inserção dos projetos
 
 ### Dia 3
-Versão final do portfólio;
-Publicação no GitHub Page
+* Versão final do portfólio
+* Publicação no GitHub Page
+
+## Riscos
+* Falta de tempo para realizar todas as ações
+* Conteúdo insuficiente ou mal organizado
+* Problemas no deploy via GitHub
+
+
+## Fluxo de Caixa do Projeto
+Valor total do projeto: R$ 300,00
+
+Desenvolvedor Full Stack (atuando também na gestão do próprio projeto pessoal)
+Valor da hora: R$ 20,00
+Carga horária: 12 horas de trabalho
+Total: R$ 240,00
+
+Contingência: R$ 60,00
