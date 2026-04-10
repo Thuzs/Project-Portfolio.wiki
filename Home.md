@@ -59,4 +59,33 @@ A justificativa para a realização desse projeto é relacionada com a crescente
 ### Premissas:
 * A plataforma GitHub será utilizada para versionamento e hospedagem do portfólio;
 * O portfólio será acessado via navegador web, sem necessidade de aplicações externas;
-*
+* O projeto utilizará apenas tecnologias front-end básicas (HTML/Markdown), sem uso de back-end;
+
+## Entregáveis
+
+### Documentação
+* Documento TAP (Termo de Abertura do Projeto);
+* Criação de Issues e Milestones.
+
+### Estrutura
+* Header (Nome, Welcome, Job, Descrição Rápida)
+* Secção 1 - Stacks Técnicas / Habilidades
+* Secção 2 - Projetos (Sites, APIs)
+* Secção 3 - Experiências Profissionais, Cursos Extracurriculares, Formação
+* Footer - Contato (e-mail e celular)
+
+### Desenvolvimento
+* Entrega do portfólio seguindo a estrutura
+
+## Marcos
+### Dia 1
+Aprovação do TAP
+Criação do repositório
+
+### Dia 2
+Estrutura inicial do site
+Inserção dos projetos
+
+### Dia 3
+Versão final do portfólio
+Publicação no GitHub Page
