@@ -79,13 +79,13 @@ A justificativa para a realização desse projeto é relacionada com a crescente
 
 ## Marcos
 ### Dia 1
-Aprovação do TAP
+Aprovação do TAP;
 Criação do repositório
 
 ### Dia 2
-Estrutura inicial do site
+Estrutura inicial do site;
 Inserção dos projetos
 
 ### Dia 3
-Versão final do portfólio
+Versão final do portfólio;
 Publicação no GitHub Page
